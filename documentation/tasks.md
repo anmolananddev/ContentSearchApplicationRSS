@@ -1,0 +1,23 @@
+# Internet Search Application (RSS Based) Task List
+
+- [/] Planning
+    - [ ] Create Implementation Plan
+    - [ ] Design URL scheme for RSS parsing
+    - [ ] User Review & Approval
+- [ ] Project Setup
+    - [ ] Create directory: `ContentSearchApplicationInternetSearchBased`
+    - [ ] Initialize Spring Boot (Java 8) backend
+    - [ ] Initialize React frontend (Vite)
+- [ ] Backend Implementation
+    - [ ] Add Jsoup/XML parser dependency
+    - [ ] Implement `RssService` to fetch and parse Google News RSS
+    - [ ] Implement `/api/search` endpoint (keyword and country support)
+- [ ] Frontend Implementation
+    - [ ] Adapt UI from previous project
+    - [ ] Add Location & Publication filters (mapped to RSS params)
+- [ ] Deployment Preparation
+    - [ ] Create `Dockerfile` for backend (for Render)
+    - [ ] Verify local hosting first
+- [ ] Verification
+    - [ ] Test search with various keywords
+    - [ ] Verify country-specific news
